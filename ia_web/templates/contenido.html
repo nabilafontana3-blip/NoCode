@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}NeuralAI — Dashboard{% endblock %}
+{% block content %}
+
+<div class="dashboard">
+  <div class="dash-header">
+    <div>
+      <p class="dash-welcome">// Bienvenido/a, alumno/a</p>
+      <h1 class="dash-title">Centro de<br>Conocimiento</h1>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    <a href="{% url 'ia' %}" class="card fade-up delay-1">
+      <div class="card-icon">🤖</div>
+      <h3>Definición de Inteligencia Artificial</h3>
+      <p>McCarthy, Turing, Minsky, Nilsson y más. Tres definiciones fundamentales que moldean el campo.</p>
+    </a>
+    <a href="{% url 'redes_neuronales' %}" class="card fade-up delay-2">
+      <div class="card-icon">🔗</div>
+      <h3>Redes Neuronales Artificiales</h3>
+      <p>Qué son las RNA, cómo se inspiran en el cerebro biológico y cuál es su estructura básica.</p>
+    </a>
+    <a href="{% url 'tipos_redes' %}" class="card fade-up delay-3">
+      <div class="card-icon">🗂️</div>
+      <h3>Tipos de Redes Neuronales</h3>
+      <p>Clasificación completa: Perceptrón, CNN, RNN, LSTM, GAN, Transformers y más.</p>
+    </a>
+  </div>
+</div>
+
+{% endblock %}

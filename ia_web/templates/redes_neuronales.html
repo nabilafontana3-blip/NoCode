@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block title %}NeuralAI — Redes Neuronales{% endblock %}
+{% block content %}
+
+<div class="content-page">
+  <a href="{% url 'contenido' %}" class="back-btn">← Volver al dashboard</a>
+
+  <p class="subtitle">// Definición y fundamentos</p>
+  <h1>Redes Neuronales<br>Artificiales</h1>
+  <hr class="divider">
+
+  <div class="definition-block fade-up">
+    <div class="author-tag">Definición general</div>
+    <p>
+      Una <strong>Red Neuronal Artificial (RNA)</strong> es un modelo computacional inspirado 
+      en el funcionamiento del sistema nervioso biológico. Está compuesta por unidades 
+      de procesamiento llamadas <em>neuronas artificiales</em> o <em>nodos</em>, organizadas 
+      en capas interconectadas que procesan información de forma distribuida y paralela.
+    </p>
+  </div>
+
+  <div class="definition-block fade-up delay-1">
+    <div class="author-tag">Estructura básica</div>
+    <p>
+      Una RNA típica está organizada en tres tipos de capas:
+    </p>
+    <br>
+    <p>
+      <strong>🔵 Capa de Entrada (Input Layer):</strong> Recibe los datos del exterior. Cada neurona 
+      representa una variable o característica del problema.<br><br>
+      <strong>🟣 Capas Ocultas (Hidden Layers):</strong> Procesan la información mediante transformaciones 
+      matemáticas. Una red puede tener una o muchas capas ocultas (redes profundas = Deep Learning).<br><br>
+      <strong>🟢 Capa de Salida (Output Layer):</strong> Produce el resultado final: una clasificación, 
+      un valor numérico, texto generado, etc.
+    </p>
+  </div>
+
+  <div class="definition-block fade-up delay-2">
+    <div class="author-tag">Funcionamiento</div>
+    <p>
+      Cada neurona recibe señales de entrada, las multiplica por <strong>pesos (weights)</strong>, 
+      suma los resultados y aplica una <strong>función de activación</strong> (como ReLU, Sigmoide 
+      o Tanh) que determina si la neurona "se activa". Durante el entrenamiento, los pesos se 
+      ajustan mediante el algoritmo de <strong>retropropagación (backpropagation)</strong> y 
+      el descenso por gradiente, minimizando el error entre la salida predicha y la real.
+    </p>
+  </div>
+
+  <div class="definition-block fade-up delay-3">
+    <div class="author-tag">Inspiración biológica</div>
+    <p>
+      El modelo fue propuesto inicialmente por <strong>Warren McCulloch y Walter Pitts</strong> (1943), 
+      quienes formalizaron matemáticamente la neurona biológica. Así como las neuronas del cerebro 
+      transmiten impulsos eléctricos a través de sinapsis, las RNA transmiten señales numéricas 
+      a través de pesos sinápticos. La capacidad de aprender surge del ajuste iterativo de estos 
+      pesos ante grandes volúmenes de datos de entrenamiento.
+    </p>
+    <p class="year">McCulloch, W. S., & Pitts, W. (1943). A logical calculus of the ideas immanent in nervous activity. Bulletin of Mathematical Biophysics, 5, 115–133.</p>
+  </div>
+</div>
+
+{% endblock %}

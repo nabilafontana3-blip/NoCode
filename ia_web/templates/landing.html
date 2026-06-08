@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block title %}NeuralAI — Inicio{% endblock %}
+{% block content %}
+
+<section class="hero">
+  <div class="hero-tag fade-up">// Inteligencia Artificial &amp; Redes Neuronales</div>
+  <h1 class="fade-up delay-1">
+    <span class="line1">Explora</span><br>
+    <span class="line2">el futuro</span><br>
+    <span class="line3">de la IA.</span>
+  </h1>
+  <p class="hero-sub fade-up delay-2">
+    Definiciones, conceptos y clasificaciones sobre Inteligencia Artificial y Redes Neuronales Artificiales.
+  </p>
+  <a href="{% url 'login' %}" class="btn-primary fade-up delay-3">Acceder al contenido →</a>
+</section>
+
+<section class="features">
+  <p class="section-label">Contenido disponible</p>
+  <h2 class="section-title">¿Qué vas a encontrar?</h2>
+  <div class="cards-grid">
+    <div class="card">
+      <div class="card-icon">🧠</div>
+      <h3>Definición de IA</h3>
+      <p>Perspectivas de McCarthy, Turing, Minsky y otros pioneros que dieron forma a la disciplina.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🔗</div>
+      <h3>Redes Neuronales Artificiales</h3>
+      <p>Qué son, cómo funcionan y por qué imitan al cerebro humano para procesar información.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⚡</div>
+      <h3>Tipos de RNA</h3>
+      <p>Desde Perceptrón hasta Transformers: todos los tipos de redes y sus aplicaciones prácticas.</p>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

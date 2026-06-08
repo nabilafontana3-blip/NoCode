@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}NeuralAI{% endblock %}</title>
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+
+  <nav>
+    <a href="{% url 'landing' %}" class="nav-logo">Neural<span>AI</span></a>
+    <div class="nav-links">
+      {% if user.is_authenticated %}
+        <a href="{% url 'contenido' %}">Dashboard</a>
+        <a href="{% url 'ia' %}">IA</a>
+        <a href="{% url 'redes_neuronales' %}">RNA</a>
+        <a href="{% url 'tipos_redes' %}">Tipos</a>
+        <a href="{% url 'logout' %}" class="btn-nav">Salir</a>
+      {% else %}
+        <a href="{% url 'login' %}" class="btn-nav">Ingresar</a>
+      {% endif %}
+    </div>
+  </nav>
+
+  {% block content %}{% endblock %}
+
+  <footer>
+   <p>NeuralAI &mdash; Inteligencia Artificial &amp; Redes Neuronales &mdash; {% now "Y" %} &mdash; Creado por Nabila Fontana y Clarisa Fontana </p>
+  </footer>
+</body>
+</html>

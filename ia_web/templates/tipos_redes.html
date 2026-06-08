@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% block title %}NeuralAI — Tipos de RNA{% endblock %}
+{% block content %}
+
+<div class="content-page">
+  <a href="{% url 'contenido' %}" class="back-btn">← Volver al dashboard</a>
+
+  <p class="subtitle">// Clasificación completa</p>
+  <h1>Tipos de Redes<br>Neuronales</h1>
+  <hr class="divider">
+
+  <div class="type-card fade-up">
+    <div class="type-icon">⬤</div>
+    <div>
+      <h3>Perceptrón</h3>
+      <span class="type-badge">Arquitectura base</span>
+      <p>La red más simple, con una sola capa. Diseñado por Frank Rosenblatt (1958). Solo resuelve problemas linealmente separables.</p>
+    </div>
+  </div>
+
+  <div class="type-card fade-up delay-1">
+    <div class="type-icon">🔁</div>
+    <div>
+      <h3>Red Feedforward (FFN)</h3>
+      <span class="type-badge">Propagación directa</span>
+      <p>La información fluye en una sola dirección: entrada → capas ocultas → salida. También llamada Perceptrón Multicapa (MLP).</p>
+    </div>
+  </div>
+
+  <div class="type-card fade-up delay-2">
+    <div class="type-icon">🖼️</div>
+    <div>
+      <h3>Red Neuronal Convolucional (CNN)</h3>
+      <span class="type-badge">Visión por computadora</span>
+      <p>Especializada en imágenes. Usa filtros convolucionales para detectar bordes y patrones. Base del reconocimiento facial y diagnóstico médico.</p>
+    </div>
+  </div>
+
+  <div class="type-card fade-up delay-3">
+    <div class="type-icon">🔄</div>
+    <div>
+      <h3>Red Neuronal Recurrente (RNN)</h3>
+      <span class="type-badge">Datos secuenciales</span>
+      <p>Conexiones cíclicas que permiten "recordar" estados previos. Ideal para texto, audio y series de tiempo.</p>
+    </div>
+  </div>
+
+  <div class="type-card fade-up">
+    <div class="type-icon">🧩</div>
+    <div>
+      <h3>LSTM</h3>
+      <span class="type-badge">Memoria de largo plazo</span>
+      <p>Variante de RNN con "puertas" que controlan el flujo de información. Excelente para traducción automática y síntesis de voz.</p>
+    </div>
+  </div>
+
+  <div class="type-card fade-up delay-1">
+    <div class="type-icon">🎭</div>
+    <div>
+      <h3>GAN — Generativa Adversarial</h3>
+      <span class="type-badge">Generación de contenido</span>
+      <p>Dos redes compiten: un Generador crea datos falsos, un Discriminador trata de detectarlos. Produce imágenes y texto hiperrealistas.</p>
+    </div>
+  </div>
+
+  <div class="type-card fade-up delay-2">
+    <div class="type-icon">🌐</div>
+    <div>
+      <h3>Transformer</h3>
+      <span class="type-badge">Estado del arte — NLP</span>
+      <p>Basado en mecanismos de a
+    {% endblock %}
+        
